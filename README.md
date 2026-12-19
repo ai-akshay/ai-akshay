@@ -1,31 +1,133 @@
-<h1>Hi 👋, I'm Akshay, Welcome in.</h1>
 
-<p>I'm Akshay, a full stack developer Senior Full-Stack Enginee · Pune, India</p>
-<h3>Things I work with</h3>
+<h1 align="center">Hi 👋, I'm Akshay Khaire</h1>
 
-<h4>Frontend</h4>
+<h3 align="center">Senior Software Engineer | Full-Stack & AI Engineering</h3>
 
-<p> <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" /> <img alt="React Native" src="https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img alt="Angular" src="https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" /> <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> 
- <img alt="Remix" src="https://img.shields.io/badge/-Remix-ea2845?style=flat-square&logo=remix&logoColor=white" />
-  <img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black" />
-  <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
+<p align="center">
+  📍 Pune, India · Currently working at <b>Pattern Technologies</b>
 </p>
 
-<h4>UI & Styling</h4>
-<p> <img alt="Tailwind CSS" src="https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" /> <img alt="Material UI" src="https://img.shields.io/badge/-Material%20UI-0081CB?style=flat-square&logo=material-ui&logoColor=white" /> <img alt="Bootstrap" src="https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white" /> <img alt="Shadcn" src="https://img.shields.io/badge/-ShadCN-FC7303?style=flat-square&logo=radix-ui&logoColor=white" /> <img alt="Native Base" src="https://img.shields.io/badge/-Native%20Base-FFA500?style=flat-square&logo=react&logoColor=white" /> </p>
-
-<h4>Backend & Databases</h4>
-<p> <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" /> <img alt="Express.js" src="https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white" /> <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /> </p>
-
-<h4>Cloud & DevOps </h4>
-<p> <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img alt="AWS" src="https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" /> <img alt="SSL Security" src="https://img.shields.io/badge/-SSL%20Security-0033CC?style=flat-square&logo=letsencrypt&logoColor=white" /> <img alt="CI/CD" src="https://img.shields.io/badge/-CI/CD-EC4D37?style=flat-square&logo=github-actions&logoColor=white" /> <img alt="Vercel" src="https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /> </p>
-
-<h4>General </h4>
-  <p> <img alt="Electron.js" src="https://img.shields.io/badge/-Electron.js-47848F?style=flat-square&logo=electron&logoColor=white" /> <img alt="WebSockets" src="https://img.shields.io/badge/-WebSockets-0078D7?style=flat-square&logo=socket.io&logoColor=white" /> <img alt="Stripe" src="https://img.shields.io/badge/-Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white" /> <img alt="Webpack" src="https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" /> <img alt="Babel" src="https://img.shields.io/badge/-Babel-F9DC3E?style=flat-square&logo=babel&logoColor=black" />
-    <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="Visual Studio Code" src="https://img.shields.io/badge/-Visual Studio Code-25aef3?style=flat-square&logo=codeium&logoColor=white" />
-   </p>
-
-<h3>Connect with me!</h3>
-<p><a href="https://github.com/ai-akshay" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> <a href="https://www.linkedin.com/in/profile-akshay-khaire" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> 
+<p align="center">
+  <a href="https://github.com/ai-akshay">GitHub</a> •
+  <a href="https://www.linkedin.com/in/profile-akshay-khaire">LinkedIn</a>
 </p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Senior Software Engineer with 8+ years of experience building scalable web applications, enterprise platforms and AI-powered product capabilities.
+
+Currently working at **Pattern Technologies**, where I contribute to product engineering initiatives across frontend, backend integrations and AI-driven platforms.
+
+I enjoy solving complex engineering problems, building reusable systems, improving application quality and collaborating with teams to deliver reliable products.
+
+- 🔭 Currently working at **Pattern Technologies**
+- 💻 Focus areas: React, Next.js, TypeScript, Node.js and AI Engineering
+- 🤖 Exploring AI agents, agentic workflows, LLM-powered applications and evaluation systems
+- 🧪 Passionate about testing, clean architecture and engineering excellence
+- 👥 Interested in technical leadership, mentoring and engineering collaboration
+- 📍 Based in Pune, India
+
+---
+
+## 💼 Professional Experience
+
+### Senior Software Engineer — Pattern Technologies
+**May 2025 – Present**
+
+Working on enterprise product engineering across Predict Traffic, Pattern Intelligence and Depict/PXM.
+
+**Product Engineering**
+- Building and enhancing enterprise applications using React, TypeScript, JavaScript and Node.js.
+- Contributing to Destiny Budgets, including budget calendars, custom flight management, API integrations and product group workflows.
+- Implementing role-based access control (RBAC) across product capabilities, including staged releases and production validation.
+- Improving application reliability, maintainability and user experience.
+
+**AI & Agentic Engineering**
+- Contributing to Pattern Intelligence (PI) and AI-powered product capabilities.
+- Working on AI agent tools and Toolsmith migrations using shared types and reusable utilities.
+- Contributing to multi-step agent workflows, tool orchestration and integrations.
+- Improving Destiny Insights workflows by simplifying tool execution.
+- Contributing to Predict Tools evaluation frameworks (Evals) and data/API validation.
+- Supporting AI-powered content-generation workflows in Depict/PXM.
+
+**Engineering Quality & Technical Contributions**
+- Contributed to the JavaScript-to-TypeScript/TSX migration across Predict UI.
+- Expanding automated test coverage using Vitest.
+- Working with Nx monorepos, Vite and pnpm.
+- Supporting production releases, debugging, issue resolution and engineering improvements.
+- Collaborating with cross-functional teams on technical implementation and delivery.
+
+### Senior Software Engineer / UI Lead — Agile Soft Systems
+**February 2018 – May 2025**
+
+- Developed scalable web applications using React.js, Next.js, JavaScript and Node.js.
+- Led frontend engineering delivery and coordinated work across teams of 7+ developers.
+- Mentored engineers, reviewed code and guided implementation decisions.
+- Built reusable UI components and integrated REST APIs.
+- Collaborated with stakeholders to translate requirements into maintainable solutions.
+- Supported production applications, debugging and continuous improvements.
+
+---
+
+## 🛠️ Technology Stack
+
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+</p>
+
+### Backend & Programming
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
+
+### AI & Agentic Engineering
+<p>
+  <img src="https://img.shields.io/badge/AI_Agents-6E40C9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Agentic_Workflows-5B6CFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM_Integrations-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tool_Orchestration-00897B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Evaluation-FF8F00?style=for-the-badge" />
+</p>
+
+### UI & Styling
+<p>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+</p>
+
+### Testing, Build & Developer Tools
+<p>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p>
+  <a href="https://github.com/ai-akshay">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/profile-akshay-khaire">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+⭐ Thanks for visiting my profile!
